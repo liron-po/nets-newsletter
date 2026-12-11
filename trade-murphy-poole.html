@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>מהדורה מיוחדת · טרייד: מרפי ופול לברוקלין, פורטר ומאן לניו אורלינס (11.12.2026)</title>
+<style>
+
+
+
+:root {
+  --bg: #000;
+  --card: #111;
+  --card-border: #2a2a2a;
+  --text: #f4f4f4;
+  --muted: #b4b4b4;
+  --faint: #8a8a8a;
+  --line: #333;
+  --white: #fff;
+  --nop: #6e6e6e;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Heebo", "Assistant", "Segoe UI", "SF Hebrew", "Arial Hebrew", "Noto Sans Hebrew", "Noto Sans", Arial, Tahoma, sans-serif;
+  text-align: right;
+  direction: rtl;
+  line-height: 1.65;
+  font-size: 17px;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; border: 0; display: block; }
+a { color: var(--white); text-underline-offset: 3px; }
+bdi[dir="ltr"] { unicode-bidi: isolate; white-space: nowrap; }
+bdi[dir="ltr"].wrap { white-space: normal; }
+.hero h1 .t { display: block; }
+.en-name { display: block; font-weight: 500; font-size: 14px; color: var(--muted); margin-top: 2px; }
+.score { direction: ltr; unicode-bidi: isolate; }
+.q-track { direction: rtl; }
+a:hover { opacity: .85; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 0 48px; }
+
+.stripe {
+  height: 8px;
+  background: repeating-linear-gradient(
+    90deg,
+    #000 0 10px,
+    #fff 10px 14px,
+    #000 14px 18px,
+    #fff 18px 22px,
+    #000 22px 32px
+  );
+}
+
+.hero {
+  padding: 28px 20px 32px;
+  background: #000;
+  border-bottom: 1px solid #222;
+}
+.logo-badge {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 18px auto;
+  overflow: hidden;
+}
+.logo-badge img { width: 74px; height: 74px; }
+.issue-meta {
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: .04em;
+  margin: 0 0 14px;
+}
+.hero h1 {
+  font-size: clamp(26px, 7vw, 36px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 6px;
+  letter-spacing: -0.02em;
+}
+.hero h1 .line2 { display: block; }
+.scoreboard {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 12px;
+  margin: 22px 0 8px;
+  flex-wrap: wrap;
+}
+.score {
+  font-size: clamp(48px, 16vw, 72px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #fff;
+}
+.score .sep { color: #666; font-weight: 500; padding: 0 4px; }
+.record {
+  display: inline-block;
+  border: 1px solid #444;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.teams {
+  font-size: 15px;
+  color: var(--muted);
+  margin: 0 0 16px;
+  font-weight: 500;
+}
+.venue, .kicker {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-size: 16px;
+}
+.kicker { color: #e8e8e8; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  margin: 14px 12px 0;
+  padding: 22px 18px 20px;
+}
+.card h2 {
+  margin: 0 0 14px;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  padding: 0 12px 0 0;
+  border-right: 3px solid #fff;
+  line-height: 1.3;
+}
+.card h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+.card p { margin: 0 0 12px; }
+.card p:last-child { margin-bottom: 0; }
+.lead { font-size: 17px; }
+
+.kv {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0 18px;
+  font-size: 15px;
+}
+.kv th, .kv td {
+  text-align: right;
+  padding: 9px 10px;
+  border-bottom: 1px solid #2a2a2a;
+  vertical-align: middle;
+}
+.kv th {
+  color: var(--faint);
+  font-weight: 500;
+  font-size: 12px;
+}
+.kv td:first-child, .kv th:first-child { color: var(--muted); width: 42%; }
+.kv td:last-child { font-weight: 700; }
+
+.quarters { margin: 6px 0 14px; }
+.q {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  margin: 0 0 12px;
+}
+.q-num {
+  width: 28px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  color: var(--faint);
+  font-size: 14px;
+}
+.q-bars { flex: 1; min-width: 0; }
+.q-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 3px 0;
+}
+.q-team { width: 4.4em; flex-shrink: 0; font-size: 12px; color: var(--muted); }
+.q-pts { width: 2.2em; flex-shrink: 0; font-weight: 700; font-size: 13px; text-align: left; }
+.q-track {
+  flex: 1;
+  min-width: 0;
+  height: 9px;
+  background: #1c1c1c;
+  border-radius: 99px;
+  overflow: hidden;
+}
+.q-fill { display: block; height: 100%; border-radius: 99px; }
+.q-fill.nets { background: #fff; }
+.q-fill.nop { background: #6a6a6a; }
+.q.total { border-top: 1px solid #2a2a2a; padding-top: 10px; margin-top: 4px; }
+.q.total .q-fill.nets { background: #fff; }
+.legend {
+  display: flex;
+  gap: 16px;
+  justify-content: flex-start;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+.legend i {
+  display: inline-block;
+  width: 10px; height: 10px;
+  border-radius: 2px;
+  margin-left: 6px;
+  vertical-align: -1px;
+}
+.legend .n { background: #fff; }
+.legend .p { background: #6a6a6a; }
+
+.player {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 16px 0;
+  border-top: 1px solid #262626;
+}
+.players .player:first-of-type { border-top: 0; padding-top: 4px; }
+.shot {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 15%;
+  background: #0a0a0a;
+  flex-shrink: 0;
+  border: 1px solid #333;
+}
+.player-body { flex: 1; min-width: 0; }
+.stats {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+.subh {
+  margin: 18px 0 10px;
+  font-size: 18px;
+  font-weight: 800;
+}
+.israeli:first-of-type .subh { margin-top: 4px; }
+.israeli-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0 10px;
+}
+.israeli-head .shot { width: 56px; height: 56px; }
+.israeli-head .subh { margin: 0; }
+
+.data {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 12px;
+  font-size: 15px;
+}
+.data th, .data td {
+  text-align: right;
+  padding: 8px 10px;
+  border-bottom: 1px solid #2a2a2a;
+}
+.data thead th {
+  font-size: 12px;
+  color: var(--faint);
+  font-weight: 500;
+  border-bottom: 1px solid #444;
+}
+.data tbody th { font-weight: 500; color: var(--muted); width: 40%; }
+.data tbody td { font-weight: 700; }
+.note { color: var(--muted); font-size: 14px; }
+
+.big-num {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+.big-num .eighty {
+  font-size: clamp(72px, 22vw, 120px);
+  font-weight: 800;
+  line-height: .85;
+  letter-spacing: -0.06em;
+  color: #fff;
+  flex-shrink: 0;
+}
+.big-num p { margin: 4px 0 0; }
+
+.sources { list-style: none; margin: 0; padding: 0; }
+.sources li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 10px;
+  margin: 0;
+  padding: 12px 0;
+  border-top: 1px solid #262626;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.sources li:first-child { border-top: 0; padding-top: 0; }
+.sources .n { color: var(--faint); font-weight: 700; padding-top: 1px; }
+.sources .src-body { min-width: 0; }
+.sources a.src-title { font-weight: 600; display: block; }
+.sources a.src-title.en { direction: ltr; text-align: left; unicode-bidi: isolate; }
+.sources .src-meta { color: var(--muted); font-size: 13px; margin-top: 3px; }
+.sources .date { white-space: nowrap; unicode-bidi: isolate; }
+
+.foot {
+  margin: 28px 20px 0;
+  color: var(--faint);
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (min-width: 700px) {
+  body { font-size: 18px; }
+  .card { margin: 18px 0 0; padding: 26px 28px 24px; }
+  .hero { padding: 36px 8px 40px; }
+  .shot { width: 88px; height: 88px; }
+}
+
+.kv3 td:nth-child(2), .kv3 td:nth-child(3) { font-weight: 700; }
+.kv3 td:first-child, .kv3 th:first-child { width: 34%; }
+
+
+
+
+
+.card ul.pts { margin: 0 0 12px; padding: 0 20px 0 0; }
+.card ul.pts li { margin: 0 0 9px; }
+.deal td { font-weight: 500 !important; vertical-align: top; width: 50%; }
+.deal td ul { margin: 0; padding: 0 18px 0 0; }
+.deal td li { margin: 0 0 6px; }
+.deal th { font-size: 13px; }
+.cmp td:first-child { color: var(--muted); width: 28%; font-weight: 500; }
+.cmp td:nth-child(2), .cmp td:nth-child(3) { font-weight: 600; }
+.sources span.src-title { font-weight: 600; display: block; }
+.sources span.src-title.en { direction: ltr; text-align: left; unicode-bidi: isolate; }
+.card h3.sub { margin: 18px 0 8px; font-size: 18px; }
+
+</style>
+
+</head>
+<body>
+<div class="stripe" aria-hidden="true"></div>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="logo-badge"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Iteg15nXldeW15zXmNeoINeg15jXoSI+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTgiIGZpbGw9IiNmZmZmZmYiLz4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1MiIgZmlsbD0iIzAwMDAwMCIvPgogIDxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjQ2IiBmaWxsPSIjZmZmZmZmIi8+CiAgPHRleHQgeD0iNjAiIHk9IjcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iU2Vnb2UgVUksIEFyaWFsIEhlYnJldywgTm90byBTYW5zIEhlYnJldywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiMwMDAwMDAiPteg15jXoTwvdGV4dD4KPC9zdmc+" alt="סמל ניוזלטר נטס" width="74" height="74"></div>
+    <p class="issue-meta">מהדורה מיוחדת · טרייד · שישי, <bdi dir="ltr">11</bdi> בדצמבר <bdi dir="ltr">2026</bdi></p>
+    <h1><span class="t">מרפי ופול לברוקלין,</span><span class="t">פורטר ומאן לניו אורלינס</span></h1>
+    <p class="record">הטרייד רשמי: הנטס הכריזו עליו בהודעה רשמית ביום שישי</p>
+  </header>
+
+  <section class="card" id="before">
+    <h2>הכתובת שהייתה על הקיר: למה פורטר היה חייב לזוז</h2>
+    <p>מתחילת העונה דיברנו וכתבנו על זה שוב ושוב: מייקל פורטר ג׳וניור לא נשאר אצלנו. הוא בן <bdi dir="ltr">28</bdi>, על חוזה נגמר של <bdi dir="ltr">40.8</bdi> מיליון דולר, בלי הארכה ובקיץ הוא היה הולך בחינם. אי אפשר להתווכח על הכישרון שלו, אבל אי אפשר לסמוך על המוטיבציה שלו — מחצית אחת חזקה ומחצית שנייה נעלם.</p><p>מה הוא נתן? קליעה וריבאונד. העונה הוא על <bdi dir="ltr">20.3</bdi> נקודות, <bdi dir="ltr">6.8</bdi> ריבאונדים ו־<bdi dir="ltr">40.3%</bdi> לשלוש. אבל בהגנה הוא עצלן, והדוגמה הכי ברורה לחוסר היציבות שלו היא המשחק הביתי מול הת׳אנדר ב־<bdi dir="ltr">30</bdi> בנובמבר, <bdi dir="ltr">24</bdi> נקודות, מתוכן רק <bdi dir="ltr">4</bdi> אחרי ההפסקה, כשאיבדנו יתרון של <bdi dir="ltr">20</bdi> והפסדנו <bdi dir="ltr">101–109</bdi>.</p><p>במקביל, הגרעין הצעיר מתחיל להתעצב. מיקל בראון מוביל את הקו האחורי, דני וולף מבסס את מעמדו, דיירון שארפ מחזיק את הריבאונד וטראורה יחזור מפציעה אחרי פתיחת עונה טובה. על הרקע הזה, מתחילת העונה הקריאה הייתה ברורה: להיפטר מפורטר כל עוד הערך שלו גבוה, ולתקן את ההגנה בעמדה שלו.</p><p>צריך להגיד, המטרה היא לא לזכות באליפות כרגע, המטרה היא לבנות זהות!</p>
+  </section>
+
+  <section class="card" id="mission">
+    <h2>המשימה: הגנה בלי לשבור את ההתקפה</h2>
+    <p>הגנה, בלי לאבד יותר מדי כלים בהתקפה. זה כל הסיפור. פורוורד שמשחק משני צדי המגרש ומתאים לציר הזמן של בראון ווולף, בלי לוותר על הבחירות הטובות שלנו ועל המקום בתקרה בקיץ <bdi dir="ltr">2027</bdi>.</p><p>על השולחן היו שתי דרכים: למכור את פורטר נטו בשביל עוד בחירות ולהסתפק בקלאוני כתחליף בינוני, או להפוך אותו לפורוורד צעיר יותר, לטווח ארוך יותר, שיודע גם לשמור וגם לקלוע. ברוקלין בחרה בדרך השנייה.</p>
+  </section>
+
+  <section class="card" id="deal">
+    <h2>המחיר והתמורה: מי בא, מי הלך, ועל מה ויתרנו</h2>
+    <table class="kv deal">
+      <thead><tr><th>ברוקלין מקבלת</th><th>ניו אורלינס מקבלת</th></tr></thead>
+      <tbody><tr><td><ul><li>טריי מרפי השלישי (<bdi dir="ltr">26</bdi>)</li><li>ג׳ורדן פול (<bdi dir="ltr">27</bdi>)</li></ul></td><td><ul><li>מייקל פורטר ג׳וניור (<bdi dir="ltr">28</bdi>)</li><li>טרנס מאן</li><li>בחירת סיבוב ראשון של הניקס ב־<bdi dir="ltr">2027</bdi> (מוגנת טופ <bdi dir="ltr">16</bdi>)</li><li>הפחות טובה מבין בחירות סיבוב ראשון ב־<bdi dir="ltr">2029</bdi> של פיניקס, יוסטון ודאלאס</li><li>בחירת סיבוב שני ב־<bdi dir="ltr">2027</bdi> (דרך הלייקרס)</li><li>בחירת סיבוב שני ב־<bdi dir="ltr">2028</bdi> (של הנטס עצמם)</li></ul></td></tr></tbody>
+    </table><p>כל ארבעת השחקנים יכולים להיכלל בטרייד נוסף לפני הדדליין ב־<bdi dir="ltr">11</bdi> בפברואר, כי הטרייד בוצע לפני ה־<bdi dir="ltr">16</bdi> בדצמבר.</p><h3 class="subh sub">מה קיבלנו</h3><ul class="pts"><li>טריי מרפי השלישי, בן <bdi dir="ltr">26</bdi>, חתום עד <bdi dir="ltr">2029</bdi> על <bdi dir="ltr">87</bdi> מיליון דולר ל־<bdi dir="ltr">3</bdi> עונות (<bdi dir="ltr">27</bdi>, <bdi dir="ltr">29</bdi> ו־<bdi dir="ltr">31</bdi> מיליון).</li><li>ג׳ורדן פול, בן <bdi dir="ltr">27</bdi>, על חוזה נגמר של <bdi dir="ltr">34</bdi> מיליון דולר.</li><li>נפטרנו מהחוזה של טרנס מאן: כ־<bdi dir="ltr">31.5</bdi> מיליון דולר על פני שתי עונות (<bdi dir="ltr">15.5</bdi> השנה ו־<bdi dir="ltr">16</bdi> בעונה הבאה).</li><li>שמרנו על הנכסים הטובים: הבחירה של יוסטון ב־<bdi dir="ltr">2027</bdi>, והבחירות של ברוקלין ושל הניקס ב־<bdi dir="ltr">2029</bdi>, בלי הגנות.</li><li>יותר מ־<bdi dir="ltr">50</bdi> מיליון דולר מקום בתקרה לקיץ <bdi dir="ltr">2027</bdi>, ועדיין <bdi dir="ltr">10–11</bdi> בחירות סיבוב ראשון, בראש הליגה או בשוויון בראש.</li></ul><h3 class="subh sub">מה הפסדנו</h3><ul class="pts"><li>שתי בחירות סיבוב ראשון מהפחות שוות שלנו: של הניקס ב־<bdi dir="ltr">2027</bdi>, מוגנת טופ <bdi dir="ltr">16</bdi>, והפחות טובה מבין פיניקס, יוסטון ודאלאס ב־<bdi dir="ltr">2029</bdi>. שתיהן לא היו שלנו מלכתחילה. הבחירה של הניקס נשארת אצלנו אם היא נופלת ללוטרי, והבחירה מ־<bdi dir="ltr">2029</bdi> היא הגרועה מבין שלוש האפשרויות.</li><li>שתי בחירות סיבוב שני: <bdi dir="ltr">2027</bdi> דרך הלייקרס, ו־<bdi dir="ltr">2028</bdi> שלנו.</li><li>כשני ריבאונדים יותר למשחק שהביא פורטר (<bdi dir="ltr">6.8</bdi> מול <bdi dir="ltr">4.8</bdi>), ויעילות קליעה קצת גבוהה יותר שלו העונה: <bdi dir="ltr">46.7%</bdi> מהשדה ו־<bdi dir="ltr">40.3%</bdi> לשלוש, מול <bdi dir="ltr">45.7%</bdi> ו־<bdi dir="ltr">37.0%</bdi> של מרפי.</li><li>הוויתור על האפשרות למכור את פורטר נטו לקבוצה שנאבקת על אליפות תמורת עוד בחירות.</li><li>סיכון הפציעות של מרפי: דלקת בגיד הפיקה בשתי הברכיים, שבגללה החמיץ <bdi dir="ltr">9</bdi> מ־<bdi dir="ltr">25</bdi> משחקי ניו אורלינס העונה. בקריירה שלו הוא עבר <bdi dir="ltr">66</bdi> משחקים בעונה רק פעם אחת.</li></ul>
+  </section>
+
+  <section class="card" id="compare">
+    <h2>מרפי מול פורטר: השוואה מהירה</h2>
+    <table class="kv kv3 cmp">
+      <thead><tr><th>קטגוריה</th><th>טריי מרפי השלישי</th><th>מייקל פורטר ג׳וניור</th></tr></thead>
+      <tbody>
+        <tr><td>גיל</td><td><bdi dir="ltr">26</bdi></td><td><bdi dir="ltr">28</bdi></td></tr>
+        <tr><td>חוזה</td><td>עד <bdi dir="ltr">2029</bdi>: <bdi dir="ltr">87</bdi> מיליון ל־<bdi dir="ltr">3</bdi> עונות (<bdi dir="ltr">27</bdi>, <bdi dir="ltr">29</bdi>, <bdi dir="ltr">31</bdi>)</td><td>נגמר בקיץ: <bdi dir="ltr">40.8</bdi> מיליון, בלי הארכה</td></tr>
+        <tr><td>נקודות למשחק</td><td><bdi dir="ltr">17.3</bdi></td><td><bdi dir="ltr">20.3</bdi></td></tr>
+        <tr><td>ריבאונדים למשחק</td><td><bdi dir="ltr">4.8</bdi></td><td><bdi dir="ltr">6.8</bdi></td></tr>
+        <tr><td>אסיסטים למשחק</td><td><bdi dir="ltr">2.8</bdi></td><td><bdi dir="ltr">1.9</bdi></td></tr>
+        <tr><td>אחוזים (שדה / שלוש)</td><td><bdi dir="ltr">45.7%</bdi> / <bdi dir="ltr">37.0%</bdi></td><td><bdi dir="ltr">46.7%</bdi> / <bdi dir="ltr">40.3%</bdi></td></tr>
+        <tr><td>הגנה</td><td>שומר יעיל - לא סטופר</td><td>עצלן, בעיקר טוב בלקרוא מסירות</td></tr>
+        <tr><td>בריאות וסיכון</td><td>דלקת בגיד הפיקה בשתי הברכיים; רק פעם אחת בקריירה מעל <bdi dir="ltr">66</bdi> משחקים</td><td>פציעות ברך וקרסול בעונה שעברה: שיחק <bdi dir="ltr">52</bdi> משחקים</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card" id="murphy">
+    <h2>המשבצת של מרפי: מחליף ישיר לפורטר</h2>
+    <p>ישר לעמדת הפורוורד הפותחת של פורטר, לצד מיקל בראון, דני וולף, ג׳וליוס ראנדל ודיירון שארפ.</p><p>מרפי בן <bdi dir="ltr">26</bdi> וחתום עד <bdi dir="ltr">2029</bdi>. העונה הוא על <bdi dir="ltr">17.3</bdi> נקודות, <bdi dir="ltr">4.8</bdi> ריבאונדים ו־<bdi dir="ltr">2.8</bdi> אסיסטים, אחרי <bdi dir="ltr">21.2</bdi> ו־<bdi dir="ltr">21.5</bdi> נקודות בשתי העונות הקודמות. ביום חמישי, מולנו, הוא קלע <bdi dir="ltr">22</bdi> נקודות עם <bdi dir="ltr">5</bdi> מ־<bdi dir="ltr">9</bdi> לשלוש.</p><p>מה הוא מביא: הגנה טובה יותר מפורטר, ויכולת ליצור יותר עם הכדור. הוא מתאים לציר הזמן של בראון ווולף, ואמור להשתלב מצוין בהתקפה של הנטס. כאמור הוא שדרוג על פורטר בהגנה, אבל לא מדובר בכוכב הגנתי מהטופ בליגה.</p><p>הדבר שצריך לעקוב אחריו: הברכיים. דלקת בגיד הפיקה בשתי הברכיים השביתה אותו לחלק מתחילת העונה.</p>
+  </section>
+
+  <section class="card" id="poole">
+    <h2>סימן השאלה: מה עושים עם ג׳ורדן פול?</h2>
+    <p>את פול דחפו לנו בעסקה פשוט כי בניו אורלינס לא רצו אותו. הוא שחקן התקפה מוכשר באחד על אחד, אבל זה לא סגנון ההתקפה שאנחנו משחקים, ובוודאי כשהוא בעצמו חור בהגנה הוא לא באמת נחוץ לסגל הזה. הוא בן <bdi dir="ltr">27</bdi>, על חוזה נגמר של <bdi dir="ltr">34</bdi> מיליון דולר, ובקיץ הוא שחקן חופשי.</p><p>על המגרש: קלע מהספסל. ב־<bdi dir="ltr">18</bdi> משחקים, בלי אף פתיחה העונה, הוא על <bdi dir="ltr">12.9</bdi> נקודות ב־<bdi dir="ltr">22.2</bdi> דקות, עם <bdi dir="ltr">41.7%</bdi> לשלוש ו־<bdi dir="ltr">92.6%</bdi> מהקו.</p><p>הוא לא חוסם את מיקל בראון. הוא יתחרה על דקות הגארדים מהספסל מול יגור דמין וקיון אליס, בזמן שנולן טראורה פצוע בשריר הירך האחורי.</p><p>אסטרטגית: בינתיים הוא יכול לתת נקודות מהספסל, אבל הייתי שמח לראות אותו עובר הלאה בעתיד — להשתמש בחוזה הנגמר של <bdi dir="ltr">34</bdi> מיליון כמשכורת מתאימה בטרייד נוסף עד הדדליין ב־<bdi dir="ltr">11</bdi> בפברואר, או פשוט לתת לו לפוג בקיץ.</p>
+  </section>
+
+  <section class="card" id="bottom-line">
+    <h2>בשורה התחתונה: פותר בעיה אחת, אבל הדרך עוד ארוכה</h2>
+    <p>זה לא טרייד חלומות ולא בדיוק כל מה שרצינו, אבל הוא עונה על הצורך המיידי: להביא מישהו במקום פורטר שנותן יותר הגנה בלי לאבד יותר מדי כלים בהתקפה.</p><p>עכשיו, אחרי שהמהלך הזה מאחורינו, אפשר סוף סוף לתת לקבוצה הזאת לשחק יחד ולגבש זהות. על הנייר זה עדיין לא חומר של פלייאוף בלי יצירה של כימיה טובה על הפרקט, וגם ברור מה עדיין חסר לנו: גבוה פיזי אמיתי שיוכל להתמודד עם מפלצות הליגה בצבע.</p><p>מרפי נותן תשובה לטווח הארוך בעמדה של פורטר בלי שוויתרנו על הבחירות הכי טובות שלנו, ואת פול עדיף לראות עובר הלאה כשהחוזה הנגמר שלו נותן גמישות עד פברואר.</p><p>הטרייד כבר רשמי, והמבחן הראשון של מרפי ופול בחולצה שלנו צפוי כבר ביום ראשון, בבית מול בוסטון, ב־<bdi dir="ltr">22:00</bdi> שעון ישראל.</p>
+  </section>
+
+  <section class="card" id="sources">
+    <h2>מקורות</h2>
+    <ol class="sources">
+<li><span class="n"><bdi dir="ltr">1.</bdi></span><div class="src-body"><a class="src-title en" href="https://www.espn.com/nba/story/_/id/50748959">Nets acquiring Trey Murphy, Jordan Poole from Pelicans for Michael Porter, Terance Mann, two 1st-rounders</a><div class="src-meta">ESPN · שמס צ׳רניה</div></div></li>
+<li><span class="n"><bdi dir="ltr">2.</bdi></span><div class="src-body"><a class="src-title en" href="https://www.espn.com/nba/story/_/id/50747479">NBA trade grades, Murphy to Nets, Porter to Pelicans</a><div class="src-meta">ESPN · זך קראם</div></div></li>
+<li><span class="n"><bdi dir="ltr">3.</bdi></span><div class="src-body"><span class="src-title en">Reports, Nets deal Michael Porter Jr. to Pelicans in 4-player swap</span><div class="src-meta">NBA.com</div></div></li>
+<li><span class="n"><bdi dir="ltr">4.</bdi></span><div class="src-body"><span class="src-title en">Nets acquire Trey Murphy III, Jordan Poole in blockbuster trade with Pelicans</span><div class="src-meta">New York Post · בריאן לואיס</div></div></li>
+<li><span class="n"><bdi dir="ltr">5.</bdi></span><div class="src-body"><span class="src-title en">BLOCKBUSTER, Nets acquire Trey Murphy III, Jordan Poole</span><div class="src-meta">NetsDaily</div></div></li>
+<li><span class="n"><bdi dir="ltr">6.</bdi></span><div class="src-body"><span class="src-title en">Nets Trading MPJ, Mann, Draft Capital To Pelicans For Murphy, Poole</span><div class="src-meta"><bdi dir="ltr">Hoops Rumors</bdi></div></div></li>
+<li><span class="n"><bdi dir="ltr">7.</bdi></span><div class="src-body"><span class="src-title en">Trey Murphy III-Michael Porter Jr. trade details</span><div class="src-meta">USA Today</div></div></li>
+<li><span class="n"><bdi dir="ltr">8.</bdi></span><div class="src-body"><span class="src-title">השפעה על הרוטציה, חוזים ותפקידים</span><div class="src-meta">NBC Sports ו־Fantasy Alarm · כולל ציטוט של מארק שטיין</div></div></li>
+<li><span class="n"><bdi dir="ltr">9.</bdi></span><div class="src-body"><span class="src-title">פציעת הברכיים של מרפי</span><div class="src-meta">Hoops Junkie ו־RotoWire</div></div></li>
+<li><span class="n"><bdi dir="ltr">10.</bdi></span><div class="src-body"><span class="src-title">סיכומי המשחקים מול שיקגו ואוקלהומה</span><div class="src-meta">AP ו־Field Level Media</div></div></li>
+<li><span class="n"><bdi dir="ltr">11.</bdi></span><div class="src-body"><span class="src-title en">The trade is official, the Nets have announced in a press release</span><div class="src-meta"><bdi dir="ltr">Hoops Rumors</bdi> · עדכון 11 בדצמבר</div></div></li>
+<li><span class="n"><bdi dir="ltr">12.</bdi></span><div class="src-body"><span class="src-title en">Michael Porter Jr., Trey Murphy III trade officially announced</span><div class="src-meta">USA Today / HoopsHype · מייקל סקוטו, 11.12.2026</div></div></li>
+<li><span class="n"><bdi dir="ltr">13.</bdi></span><div class="src-body"><span class="src-title en">Murphy and Poole to Nets, Porter Jr. and Mann to Pelicans in trade along with picks</span><div class="src-meta">AP · טים ריינולדס</div></div></li>
+<li><span class="n"><bdi dir="ltr">14.</bdi></span><div class="src-body"><span class="src-title en">Welcome to Brooklyn Trey Murphy III and Jordan Poole</span><div class="src-meta">האתר הרשמי של ברוקלין נטס</div></div></li>
+    </ol>
+  </section>
+
+  <p class="foot">מהדורה מיוחדת · טרייד · ניוזלטר נטס · 11 בדצמבר 2026<br>
+<span style="display:block;margin-top:6px;font-size:11px;">הסמל הוא עיצוב מקורי של הניוזלטר, לא סימן רשמי של ה־NBA או של הנטס.</span></p>
+</div>
+</body>
+</html>
