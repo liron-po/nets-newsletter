@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<title>גיליון 13 – נטס 121, פליקנס 116 (10.12.2026)</title>
+<style>
+
+
+
+:root {
+  --bg: #000;
+  --card: #111;
+  --card-border: #2a2a2a;
+  --text: #f4f4f4;
+  --muted: #b4b4b4;
+  --faint: #8a8a8a;
+  --line: #333;
+  --white: #fff;
+  --nop: #6e6e6e;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Heebo", "Assistant", "Segoe UI", "SF Hebrew", "Arial Hebrew", "Noto Sans Hebrew", "Noto Sans", Arial, Tahoma, sans-serif;
+  text-align: right;
+  direction: rtl;
+  line-height: 1.65;
+  font-size: 17px;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; border: 0; display: block; }
+a { color: var(--white); text-underline-offset: 3px; }
+bdi[dir="ltr"] { unicode-bidi: isolate; white-space: nowrap; }
+bdi[dir="ltr"].wrap { white-space: normal; }
+.hero h1 .t { display: block; }
+.en-name { display: block; font-weight: 500; font-size: 14px; color: var(--muted); margin-top: 2px; }
+.score { direction: ltr; unicode-bidi: isolate; }
+.q-track { direction: rtl; }
+a:hover { opacity: .85; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 0 48px; }
+
+.stripe {
+  height: 8px;
+  background: repeating-linear-gradient(
+    90deg,
+    #000 0 10px,
+    #fff 10px 14px,
+    #000 14px 18px,
+    #fff 18px 22px,
+    #000 22px 32px
+  );
+}
+
+.hero {
+  padding: 28px 20px 32px;
+  background: #000;
+  border-bottom: 1px solid #222;
+}
+.logo-badge {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 18px auto;
+  overflow: hidden;
+}
+.logo-badge img { width: 74px; height: 74px; }
+.issue-meta {
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: .04em;
+  margin: 0 0 14px;
+}
+.hero h1 {
+  font-size: clamp(26px, 7vw, 36px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 6px;
+  letter-spacing: -0.02em;
+}
+.hero h1 .line2 { display: block; }
+.scoreboard {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 12px;
+  margin: 22px 0 8px;
+  flex-wrap: wrap;
+}
+.score {
+  font-size: clamp(48px, 16vw, 72px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #fff;
+}
+.score .sep { color: #666; font-weight: 500; padding: 0 4px; }
+.record {
+  display: inline-block;
+  border: 1px solid #444;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.teams {
+  font-size: 15px;
+  color: var(--muted);
+  margin: 0 0 16px;
+  font-weight: 500;
+}
+.venue, .kicker {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-size: 16px;
+}
+.kicker { color: #e8e8e8; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  margin: 14px 12px 0;
+  padding: 22px 18px 20px;
+}
+.card h2 {
+  margin: 0 0 14px;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  padding: 0 12px 0 0;
+  border-right: 3px solid #fff;
+  line-height: 1.3;
+}
+.card h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+.card p { margin: 0 0 12px; }
+.card p:last-child { margin-bottom: 0; }
+.lead { font-size: 17px; }
+
+.kv {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0 18px;
+  font-size: 15px;
+}
+.kv th, .kv td {
+  text-align: right;
+  padding: 9px 10px;
+  border-bottom: 1px solid #2a2a2a;
+  vertical-align: middle;
+}
+.kv th {
+  color: var(--faint);
+  font-weight: 500;
+  font-size: 12px;
+}
+.kv td:first-child, .kv th:first-child { color: var(--muted); width: 42%; }
+.kv td:last-child { font-weight: 700; }
+
+.quarters { margin: 6px 0 14px; }
+.q {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  margin: 0 0 12px;
+}
+.q-num {
+  width: 28px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  color: var(--faint);
+  font-size: 14px;
+}
+.q-bars { flex: 1; min-width: 0; }
+.q-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 3px 0;
+}
+.q-team { width: 4.4em; flex-shrink: 0; font-size: 12px; color: var(--muted); }
+.q-pts { width: 2.2em; flex-shrink: 0; font-weight: 700; font-size: 13px; text-align: left; }
+.q-track {
+  flex: 1;
+  min-width: 0;
+  height: 9px;
+  background: #1c1c1c;
+  border-radius: 99px;
+  overflow: hidden;
+}
+.q-fill { display: block; height: 100%; border-radius: 99px; }
+.q-fill.nets { background: #fff; }
+.q-fill.nop { background: #6a6a6a; }
+.q.total { border-top: 1px solid #2a2a2a; padding-top: 10px; margin-top: 4px; }
+.q.total .q-fill.nets { background: #fff; }
+.legend {
+  display: flex;
+  gap: 16px;
+  justify-content: flex-start;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+.legend i {
+  display: inline-block;
+  width: 10px; height: 10px;
+  border-radius: 2px;
+  margin-left: 6px;
+  vertical-align: -1px;
+}
+.legend .n { background: #fff; }
+.legend .p { background: #6a6a6a; }
+
+.player {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 16px 0;
+  border-top: 1px solid #262626;
+}
+.players .player:first-of-type { border-top: 0; padding-top: 4px; }
+.shot {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 15%;
+  background: #0a0a0a;
+  flex-shrink: 0;
+  border: 1px solid #333;
+}
+.player-body { flex: 1; min-width: 0; }
+.stats {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+.subh {
+  margin: 18px 0 10px;
+  font-size: 18px;
+  font-weight: 800;
+}
+.israeli:first-of-type .subh { margin-top: 4px; }
+.israeli-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0 10px;
+}
+.israeli-head .shot { width: 56px; height: 56px; }
+.israeli-head .subh { margin: 0; }
+
+.data {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 12px;
+  font-size: 15px;
+}
+.data th, .data td {
+  text-align: right;
+  padding: 8px 10px;
+  border-bottom: 1px solid #2a2a2a;
+}
+.data thead th {
+  font-size: 12px;
+  color: var(--faint);
+  font-weight: 500;
+  border-bottom: 1px solid #444;
+}
+.data tbody th { font-weight: 500; color: var(--muted); width: 40%; }
+.data tbody td { font-weight: 700; }
+.note { color: var(--muted); font-size: 14px; }
+
+.big-num {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+.big-num .eighty {
+  font-size: clamp(72px, 22vw, 120px);
+  font-weight: 800;
+  line-height: .85;
+  letter-spacing: -0.06em;
+  color: #fff;
+  flex-shrink: 0;
+}
+.big-num p { margin: 4px 0 0; }
+
+.sources { list-style: none; margin: 0; padding: 0; }
+.sources li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 10px;
+  margin: 0;
+  padding: 12px 0;
+  border-top: 1px solid #262626;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.sources li:first-child { border-top: 0; padding-top: 0; }
+.sources .n { color: var(--faint); font-weight: 700; padding-top: 1px; }
+.sources .src-body { min-width: 0; }
+.sources a.src-title { font-weight: 600; display: block; }
+.sources a.src-title.en { direction: ltr; text-align: left; unicode-bidi: isolate; }
+.sources .src-meta { color: var(--muted); font-size: 13px; margin-top: 3px; }
+.sources .date { white-space: nowrap; unicode-bidi: isolate; }
+
+.foot {
+  margin: 28px 20px 0;
+  color: var(--faint);
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (min-width: 700px) {
+  body { font-size: 18px; }
+  .card { margin: 18px 0 0; padding: 26px 28px 24px; }
+  .hero { padding: 36px 8px 40px; }
+  .shot { width: 88px; height: 88px; }
+}
+
+.kv3 td:nth-child(2), .kv3 td:nth-child(3) { font-weight: 700; }
+.kv3 td:first-child, .kv3 th:first-child { width: 34%; }
+
+
+
+
+</style>
+
+<body>
+<div class="stripe" aria-hidden="true"></div>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="logo-badge"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Iteg15nXldeW15zXmNeoINeg15jXoSI+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTgiIGZpbGw9IiNmZmZmZmYiLz4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1MiIgZmlsbD0iIzAwMDAwMCIvPgogIDxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjQ2IiBmaWxsPSIjZmZmZmZmIi8+CiAgPHRleHQgeD0iNjAiIHk9IjcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iU2Vnb2UgVUksIEFyaWFsIEhlYnJldywgTm90byBTYW5zIEhlYnJldywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiMwMDAwMDAiPteg15jXoTwvdGV4dD4KPC9zdmc+" alt="סמל ניוזלטר נטס" width="74" height="74"></div>
+    <p class="issue-meta">גיליון 13 · 11 בדצמבר 2026</p>
+    <h1><span class="t">הפעם ההארכה הייתה שלנו:</span><span class="t">ברוקלין נטס <bdi dir="ltr">121</bdi>,</span><span class="t">ניו אורלינס פליקנס <bdi dir="ltr">116</bdi></span></h1>
+    <div class="scoreboard">
+      <div class="score"><bdi dir="ltr">121–116</bdi></div>
+    </div>
+    <p class="record">המאזן אחרי הניצחון: <bdi dir="ltr">8–15</bdi>, שלושה ניצחונות ברצף (<bdi dir="ltr">AP</bdi>), הרצף הארוך ביותר שלנו מאז דצמבר <bdi dir="ltr">2025</bdi> (ניו יורק פוסט). ניו אורלינס ירדה ל־<bdi dir="ltr">7–18</bdi>, שלושה הפסדים ברצף ושמונה מעשרת האחרונים (<bdi dir="ltr">AP</bdi>). במפגש הקודם, ב־<bdi dir="ltr">11.11</bdi> בניו אורלינס, ניצחנו <bdi dir="ltr">145–111</bdi>. ומשפט אחד על הערב: אחרי כל הקריסות של תחילת העונה, הפעם במשחק צמוד ובהארכה לא התפרקנו, וראנדל ובראון סגרו אותו.</p>
+    <p class="teams">ברוקלין נטס <bdi dir="ltr">121</bdi> – ניו אורלינס פליקנס <bdi dir="ltr">116</bdi> (הארכה)</p>
+    <p class="venue">חמישי, <bdi dir="ltr">10</bdi> בדצמבר <bdi dir="ltr">2026</bdi>, בברקליס סנטר בברוקלין, מול <bdi dir="ltr">15,042</bdi> צופים, הקהל הקטן ביותר שלנו העונה (ניו יורק פוסט). אצלנו המשחק עלה ביום שישי ב־<bdi dir="ltr">02:30</bdi> (שעון ישראל).</p>
+  </header>
+
+  <section class="card" id="bottom-line">
+    <h2>השורה התחתונה</h2>
+    <p class="lead">משחק צמוד מהדקה הראשונה ועד האחרונה: <bdi dir="ltr">29</bdi> חילופי הובלה ו־<bdi dir="ltr">23</bdi> מצבי שוויון, ואף קבוצה לא הובילה ביותר מ־<bdi dir="ltr">7</bdi> (<bdi dir="ltr">Nets Wire</bdi>; דוח הסופר הרשמי). ברבע הראשון וולף קלע שתי שלשות בחמש הדקות הראשונות (<bdi dir="ltr">NetsDaily</bdi>), אבל הם ניצחו את הרבע <bdi dir="ltr">29–25</bdi>. בשני בראון לקח את המשחק, כולל ארבע זריקות עונשין בפתיחת הרבע (<bdi dir="ltr">NetsDaily</bdi>), וניצחנו אותו <bdi dir="ltr">28–24</bdi>. להפסקה הלכנו בשוויון <bdi dir="ltr">53–53</bdi>, כשהחמישייה הפותחת מנצחת <bdi dir="ltr">45–33</bdi> והספסל מפסיד <bdi dir="ltr">20–8</bdi> (<bdi dir="ltr">NetsDaily</bdi>).</p>
+    <p>ברבע השלישי נשארנו צמודים, <bdi dir="ltr">25–26</bdi>, אבל איבדנו בו שמונה כדורים (דוח הסופר הרשמי). ברביעי היו עוד חילופי הובלה, וראנדל קלע בו <bdi dir="ltr">12</bdi> (ניו יורק פוסט). בהתקפה האחרונה של הזמן החוקי בראון החטיא שלשה לניצחון, ראנדל לקח את הריבאונד בהתקפה וקלע ל־<bdi dir="ltr">108–106</bdi> עם <bdi dir="ltr">5.1</bdi> שניות, ואז עשה עבירה על וויליאמסון, שהשווה מהקו עם <bdi dir="ltr">2.7</bdi> שניות (דוח הסופר הרשמי; <bdi dir="ltr">NetsDaily</bdi>).</p>
+    <h3 style="font-size:15px;margin:18px 0 8px;font-weight:800;">מספרי מפתח</h3>
+    <table class="kv kv3">
+      <thead><tr><th>מדד</th><th>נטס</th><th>פליקנס</th></tr></thead>
+      <tbody>
+        <tr><td>מהשדה</td><td><bdi dir="ltr">44/92</bdi> (<bdi dir="ltr">47.8%</bdi>)</td><td><bdi dir="ltr">40/88</bdi> (<bdi dir="ltr">45.5%</bdi>)</td></tr>
+        <tr><td>לשלוש</td><td><bdi dir="ltr">17/48</bdi> (<bdi dir="ltr">35.4%</bdi>)</td><td><bdi dir="ltr">13/36</bdi> (<bdi dir="ltr">36.1%</bdi>)</td></tr>
+        <tr><td>עונשין</td><td><bdi dir="ltr">16/18</bdi> (<bdi dir="ltr">88.9%</bdi>)</td><td><bdi dir="ltr">23/28</bdi> (<bdi dir="ltr">82.1%</bdi>)</td></tr>
+        <tr><td>ריבאונדים (בהתקפה)</td><td><bdi dir="ltr">55</bdi> (<bdi dir="ltr">15</bdi>)</td><td><bdi dir="ltr">37</bdi> (<bdi dir="ltr">11</bdi>)</td></tr>
+        <tr><td>אסיסטים</td><td><bdi dir="ltr">28</bdi></td><td><bdi dir="ltr">21</bdi></td></tr>
+        <tr><td>איבודים (נקודות מהם ליריבה)</td><td><bdi dir="ltr">23</bdi> (<bdi dir="ltr">25</bdi>)</td><td><bdi dir="ltr">14</bdi> (<bdi dir="ltr">19</bdi>)</td></tr>
+        <tr><td>נקודות בצבע</td><td><bdi dir="ltr">48</bdi></td><td><bdi dir="ltr">54</bdi></td></tr>
+        <tr><td>נקודות מהזדמנות שנייה</td><td><bdi dir="ltr">27</bdi></td><td><bdi dir="ltr">11</bdi></td></tr>
+        <tr><td>נקודות ממתפרצות</td><td><bdi dir="ltr">14</bdi></td><td><bdi dir="ltr">17</bdi></td></tr>
+      </tbody>
+    </table>
+    <h3 style="font-size:15px;margin:8px 0 10px;font-weight:800;">נקודות לפי רבעים</h3>
+    <div class="legend"><span><i class="n"></i>נטס</span><span><i class="p"></i>פליקנס</span></div>
+    <div class="quarters">
+    <div class="q">
+      <div class="q-num"><bdi dir="ltr">1</bdi></div>
+      <div class="q-bars">
+        <div class="q-line"><span class="q-team">נטס</span><span class="q-track"><span class="q-fill nets" style="width:86.2%"></span></span><span class="q-pts"><bdi dir="ltr">25</bdi></span></div>
+        <div class="q-line"><span class="q-team">פליקנס</span><span class="q-track"><span class="q-fill nop" style="width:100.0%"></span></span><span class="q-pts"><bdi dir="ltr">29</bdi></span></div>
+      </div>
+    </div>
+    <div class="q">
+      <div class="q-num"><bdi dir="ltr">2</bdi></div>
+      <div class="q-bars">
+        <div class="q-line"><span class="q-team">נטס</span><span class="q-track"><span class="q-fill nets" style="width:100.0%"></span></span><span class="q-pts"><bdi dir="ltr">28</bdi></span></div>
+        <div class="q-line"><span class="q-team">פליקנס</span><span class="q-track"><span class="q-fill nop" style="width:85.7%"></span></span><span class="q-pts"><bdi dir="ltr">24</bdi></span></div>
+      </div>
+    </div>
+    <div class="q">
+      <div class="q-num"><bdi dir="ltr">3</bdi></div>
+      <div class="q-bars">
+        <div class="q-line"><span class="q-team">נטס</span><span class="q-track"><span class="q-fill nets" style="width:96.2%"></span></span><span class="q-pts"><bdi dir="ltr">25</bdi></span></div>
+        <div class="q-line"><span class="q-team">פליקנס</span><span class="q-track"><span class="q-fill nop" style="width:100.0%"></span></span><span class="q-pts"><bdi dir="ltr">26</bdi></span></div>
+      </div>
+    </div>
+    <div class="q">
+      <div class="q-num"><bdi dir="ltr">4</bdi></div>
+      <div class="q-bars">
+        <div class="q-line"><span class="q-team">נטס</span><span class="q-track"><span class="q-fill nets" style="width:100.0%"></span></span><span class="q-pts"><bdi dir="ltr">30</bdi></span></div>
+        <div class="q-line"><span class="q-team">פליקנס</span><span class="q-track"><span class="q-fill nop" style="width:96.7%"></span></span><span class="q-pts"><bdi dir="ltr">29</bdi></span></div>
+      </div>
+    </div>
+    <div class="q">
+      <div class="q-num"><bdi dir="ltr">OT</bdi></div>
+      <div class="q-bars">
+        <div class="q-line"><span class="q-team">נטס</span><span class="q-track"><span class="q-fill nets" style="width:100.0%"></span></span><span class="q-pts"><bdi dir="ltr">13</bdi></span></div>
+        <div class="q-line"><span class="q-team">פליקנס</span><span class="q-track"><span class="q-fill nop" style="width:61.5%"></span></span><span class="q-pts"><bdi dir="ltr">8</bdi></span></div>
+      </div>
+    </div>
+    </div>
+    <p>הפסדנו את הראשון ב־<bdi dir="ltr">4</bdi> ואת השלישי בנקודה, ניצחנו את השני ב־<bdi dir="ltr">4</bdi> ואת הרביעי בנקודה, ואת ההארכה ב־<bdi dir="ltr">5</bdi>. הזמן החוקי נגמר <bdi dir="ltr">108–108</bdi>.</p>
+  </section>
+  <section class="card players" id="players">
+    <h2>השחקנים במבט שלי</h2>
+    <article class="player">
+      <img class="shot" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IteS17PXldec15nXldehINeo15DXoNeT15wiPgogIDxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjU4IiBmaWxsPSIjMWExYTFhIi8+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTYiIGZpbGw9IiMwMDAwMDAiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHRleHQgeD0iNjAiIHk9IjcyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iU2Vnb2UgVUksIEFyaWFsIEhlYnJldywgTm90byBTYW5zIEhlYnJldywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNmZmZmZmYiPteS16g8L3RleHQ+Cjwvc3ZnPg==" alt="ג׳וליוס ראנדל" width="88" height="88">
+      <div class="player-body">
+        <h3>ג׳וליוס ראנדל<span class="en-name"><bdi dir="ltr">(Julius Randle)</bdi></span></h3>
+        <p><strong>אגרסיבי כהרגלו וקולע טוב, אבל לא תמיד יעיל, והאיבודים שלו טפשיים.</strong> <bdi dir="ltr">32</bdi> נקודות ב־<bdi dir="ltr">13</bdi> מ־<bdi dir="ltr">24</bdi>, ו־<bdi dir="ltr">12</bdi> מהן ברבע הרביעי (ניו יורק פוסט), אבל גם חמישה איבודים. בסוף הזמן החוקי לקח ריבאונד בהתקפה וקלע ל־<bdi dir="ltr">108–106</bdi>, ואז עשה עבירה מיותרת על וויליאמסון, שהשווה מהקו עם <bdi dir="ltr">2.7</bdi> שניות לסיום. בהארכה קלע את שני הסלים באמצע ריצת ה־<bdi dir="ltr">9–0</bdi> (דוח הסופר הרשמי). הוא הכוכב שלנו, וכשהוא בוחר נכון זה כמעט בלתי ניתן לעצירה.</p>
+      </div>
+    </article>
+    <article class="player">
+      <img class="shot" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itee15nXp9ecINeR16jXkNeV158g15LXs9eV16DXmdeV16giPgogIDxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjU4IiBmaWxsPSIjMWExYTFhIi8+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTYiIGZpbGw9IiMwMDAwMDAiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHRleHQgeD0iNjAiIHk9IjcyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iU2Vnb2UgVUksIEFyaWFsIEhlYnJldywgTm90byBTYW5zIEhlYnJldywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNmZmZmZmYiPtee15E8L3RleHQ+Cjwvc3ZnPg==" alt="מיקל בראון ג׳וניור" width="88" height="88">
+      <div class="player-body">
+        <h3>מיקל בראון ג׳וניור<span class="en-name"><bdi dir="ltr">(Mikel Brown Jr.)</bdi></span></h3>
+        <p><strong>שיא קריירה, והמשחק הכי טוב שלו עד עכשיו.</strong> <bdi dir="ltr">29</bdi> נקודות ב־<bdi dir="ltr">10</bdi> מ־<bdi dir="ltr">17</bdi> ו־<bdi dir="ltr">5</bdi> מ־<bdi dir="ltr">9</bdi> לשלוש, ו־<bdi dir="ltr">+26</bdi>, הפלוס־מינוס הכי גבוה במשחק, בפער של <bdi dir="ltr">10</bdi> מהשני. <bdi dir="ltr">14</bdi> מהנקודות הגיעו במחצית השנייה, ובדקות הסיום של הרביעי הוא וראנדל קלעו או מסרו ל־<bdi dir="ltr">12</bdi> נקודות רצופות שלנו (<bdi dir="ltr">NetsDaily</bdi>). לפי <bdi dir="ltr">NetsDaily</bdi>, זה מספר הנקודות הגבוה ביותר של רוקי בנטס מאז קאם תומאס (<bdi dir="ltr">30</bdi>) בפברואר <bdi dir="ltr">2022</bdi>. עדיין יש לו נטייה לאבד את הכדור: ארבעה איבודים, שלושה מהם מסירות רעות. על ההגנה שלנו ברצף הזה אמר: "בהתחלה של העונה נתנו לקבוצות להכתיב איך הן באות לשחק נגדנו... אנחנו עושים עבודה הרבה יותר טובה בלהכתיב איך אנחנו משחקים, ואת הלחץ על הכדור ואת הפיזיות שלנו בצד ההגנתי" (ניו יורק פוסט).</p>
+      </div>
+    </article>
+    <article class="player">
+      <img class="shot" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IteT16DXmSDXldeV15zXoyI+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTgiIGZpbGw9IiMxYTFhMWEiLz4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NiIgZmlsbD0iIzAwMDAwMCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSI2MCIgeT0iNzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSwgQXJpYWwgSGVicmV3LCBOb3RvIFNhbnMgSGVicmV3LCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2ZmZmZmZiI+15PXlTwvdGV4dD4KPC9zdmc+" alt="דני וולף" width="88" height="88">
+      <div class="player-body">
+        <h3>דני וולף<span class="en-name"><bdi dir="ltr">(Danny Wolf)</bdi></span></h3>
+        <p><strong>עוד ערב גדול מהקשת, והוא כבר לא פרויקט אלא חלק קבוע מהקבוצה, הרבה לפני הזמן.</strong> <bdi dir="ltr">6</bdi> מ־<bdi dir="ltr">10</bdi> לשלוש, <bdi dir="ltr">21</bdi> נקודות ו־<bdi dir="ltr">12</bdi> ריבאונדים, שיא קריירה. בשלושת משחקי הרצף הוא קלע <bdi dir="ltr">14</bdi> מ־<bdi dir="ltr">24</bdi> מהקשת, ו־<bdi dir="ltr">51.9%</bdi> העונה (<bdi dir="ltr">NetsDaily</bdi>). השלשה שלו בהארכה העלתה אותנו ל־<bdi dir="ltr">114–113</bdi>, ומאז לא ירדנו מהיתרון (ניו יורק פוסט). הפירוט בפינת הישראלים.</p>
+      </div>
+    </article>
+    <article class="player">
+      <img class="shot" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itee15nXmden15wg16TXldeo15jXqCDXktez15XXoNeZ15XXqCI+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTgiIGZpbGw9IiMxYTFhMWEiLz4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NiIgZmlsbD0iIzAwMDAwMCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSI2MCIgeT0iNzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSwgQXJpYWwgSGVicmV3LCBOb3RvIFNhbnMgSGVicmV3LCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2ZmZmZmZiI+157XpDwvdGV4dD4KPC9zdmc+" alt="מייקל פורטר ג׳וניור" width="88" height="88">
+      <div class="player-body">
+        <h3>מייקל פורטר ג׳וניור<span class="en-name"><bdi dir="ltr">(Michael Porter Jr.)</bdi></span></h3>
+        <p>הפעם שיחק ארבעים דקות, ונתן עבודה גם במחצית השנייה, בעיקר מתחת לסלים. <bdi dir="ltr">42:05</bdi> דקות, הכי הרבה בקבוצה, <bdi dir="ltr">21</bdi> נקודות ב־<bdi dir="ltr">9</bdi> מ־<bdi dir="ltr">16</bdi>, ו־<bdi dir="ltr">13</bdi> ריבאונדים, <bdi dir="ltr">12</bdi> מהם בהגנה, ו־<bdi dir="ltr">+16</bdi>. אחרי <bdi dir="ltr">13</bdi> נקודות במחצית הראשונה קלע <bdi dir="ltr">8</bdi> בשלישי, וברביעי לא זרק אף זריקה, אבל לקח בו שני ריבאונדים בהגנה, ועוד שלושה בהארכה (דוח הסופר הרשמי). <bdi dir="ltr">Nets Wire</bdi> נתנו לו A וכתבו שעשה גם מהלכי הגנה טובים כמגן עזר. בצד השני: שלושה איבודים, אחד מהם מסירה רעה בהארכה, ו־<bdi dir="ltr">0</bdi> מ־<bdi dir="ltr">2</bdi> לשלוש בהארכה.</p>
+        <p>ואחרי המשחק, הפרק שלו אצלנו מסתיים. שמס חרניה ב־<bdi dir="ltr">ESPN</bdi> וניו יורק פוסט (בריאן לואיס) אישרו את העסקה: הנטס שולחים את פורטר, טרנס מאן, שתי בחירות סיבוב ראשון ושתי בחירות סיבוב שני לניו אורלינס, תמורת טריי מרפי השלישי וג׳ורדן פול. העסקה ממתינה לאישור משרד הליגה ביום שישי. הפירוט המלא בגיליון מיוחד נפרד על הטרייד.</p>
+      </div>
+    </article>
+    <article class="player">
+      <img class="shot" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IteT15nXmdeo15XXnyDXqdeQ16jXpCI+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTgiIGZpbGw9IiMxYTFhMWEiLz4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NiIgZmlsbD0iIzAwMDAwMCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSI2MCIgeT0iNzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSwgQXJpYWwgSGVicmV3LCBOb3RvIFNhbnMgSGVicmV3LCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2ZmZmZmZiI+15PXqTwvdGV4dD4KPC9zdmc+" alt="דיירון שארפ" width="88" height="88">
+      <div class="player-body">
+        <h3>דיירון שארפ<span class="en-name"><bdi dir="ltr">(Day'Ron Sharpe)</bdi></span></h3>
+        <p><strong>נעלם בנקודות, אבל מצוין בהגנה ועדיין שולט מתחת לסלים.</strong> <bdi dir="ltr">13</bdi> ריבאונדים, <bdi dir="ltr">6</bdi> מהם בהתקפה, ושלוש חטיפות, מול <bdi dir="ltr">2</bdi> נקודות ב־<bdi dir="ltr">1</bdi> מ־<bdi dir="ltr">5</bdi>. בהארכה לקח שלושה ריבאונדים בהגנה, כולל אחד אחרי שלשה מוחטאת של מרפי, בהתקפה שנגמרה בלייאפ של ראנדל ל־<bdi dir="ltr">116–113</bdi> (ניו יורק פוסט). העבירות שוב הפריעו: הרביעית בשלישי הוציאה אותו, והחמישית הגיעה בהארכה (דוח הסופר הרשמי).</p>
+      </div>
+    </article>
+    <article class="player">
+      <img class="shot" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Iteg15XXkNeUINen15zXkNeV16DXmSI+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTgiIGZpbGw9IiMxYTFhMWEiLz4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NiIgZmlsbD0iIzAwMDAwMCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSI2MCIgeT0iNzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSwgQXJpYWwgSGVicmV3LCBOb3RvIFNhbnMgSGVicmV3LCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2ZmZmZmZiI+16DXpzwvdGV4dD4KPC9zdmc+" alt="נואה קלאוני" width="88" height="88">
+      <div class="player-body">
+        <h3>נואה קלאוני<span class="en-name"><bdi dir="ltr">(Noah Clowney)</bdi></span></h3>
+        <p>שתי שלשות ברביעי, כשהספסל היה צריך לתת משהו. <bdi dir="ltr">9</bdi> נקודות, <bdi dir="ltr">6</bdi> מהן במחצית השנייה, ו־<bdi dir="ltr">2</bdi> מ־<bdi dir="ltr">3</bdi> לשלוש, כולל שלשה לשוויון <bdi dir="ltr">86–86</bdi> ברביעי (דוח הסופר הרשמי). <bdi dir="ltr">30:39</bdi> דקות, הכי הרבה מהספסל.</p>
+      </div>
+    </article>
+    <article class="player">
+      <img class="shot" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IteZ15LXldeoINeT157XmdefIj4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1OCIgZmlsbD0iIzFhMWExYSIvPgogIDxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjU2IiBmaWxsPSIjMDAwMDAwIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMyIvPgogIDx0ZXh0IHg9IjYwIiB5PSI3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLCBBcmlhbCBIZWJyZXcsIE5vdG8gU2FucyBIZWJyZXcsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjM2IiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjZmZmZmZmIj7XmdeTPC90ZXh0Pgo8L3N2Zz4=" alt="יגור דמין" width="88" height="88">
+      <div class="player-body">
+        <h3>יגור דמין<span class="en-name"><bdi dir="ltr">(Egor Dëmin)</bdi></span></h3>
+        <p><strong><bdi dir="ltr">-23</bdi>, הכי גרוע בקבוצה, וזה מסכם את מה שרואים כבר זמן: בראון הוא הגארד שלנו, לא דמין.</strong> באותו ערב שבו בראון סיים ב־<bdi dir="ltr">+26</bdi>, דמין קלע <bdi dir="ltr">1</bdi> מ־<bdi dir="ltr">7</bdi>, איבד שלושה כדורים וצבר ארבע עבירות ב־<bdi dir="ltr">16:55</bdi> דקות. ברבע השני צבר שלוש עבירות, ולפי <bdi dir="ltr">NetsDaily</bdi> גם נוצח בדרך לסל באלי־הופ של מיסי. ברביעי איבד שני כדורים ופספס סוויץ׳ שהסתיים בדאנק של ביי ל־<bdi dir="ltr">92–90</bdi> (<bdi dir="ltr">NetsDaily</bdi>). אני אומר את זה מההתחלה, ומה שרואים מהשניים בקבוצה הזאת רק מחזק את זה. פרננדז: "אני יודע שהוא טוב יותר מהמשחק של הערב... אני לא מודאג" (<bdi dir="ltr">NetsDaily</bdi>).</p>
+      </div>
+    </article>
+    <article class="player">
+      <img class="shot" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Iten15nXldefINeQ15zXmdehIj4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1OCIgZmlsbD0iIzFhMWExYSIvPgogIDxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjU2IiBmaWxsPSIjMDAwMDAwIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMyIvPgogIDx0ZXh0IHg9IjYwIiB5PSI3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLCBBcmlhbCBIZWJyZXcsIE5vdG8gU2FucyBIZWJyZXcsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjM2IiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjZmZmZmZmIj7Xp9eQPC90ZXh0Pgo8L3N2Zz4=" alt="קיון אליס" width="88" height="88">
+      <div class="player-body">
+        <h3>קיון אליס<span class="en-name"><bdi dir="ltr">(Keon Ellis)</bdi></span></h3>
+        <p>ערב בלי נקודות. <bdi dir="ltr">0</bdi> מ־<bdi dir="ltr">5</bdi>, כולן שלשות, ו־<bdi dir="ltr">-14</bdi> ב־<bdi dir="ltr">15:38</bdi> דקות. <bdi dir="ltr">Nets Wire</bdi> נתנו לו D.</p>
+      </div>
+    </article>
+    <article class="player">
+      <img class="shot" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IteS16jXoNeYINeg15zXodeV158iPgogIDxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjU4IiBmaWxsPSIjMWExYTFhIi8+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTYiIGZpbGw9IiMwMDAwMDAiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHRleHQgeD0iNjAiIHk9IjcyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iU2Vnb2UgVUksIEFyaWFsIEhlYnJldywgTm90byBTYW5zIEhlYnJldywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNmZmZmZmYiPteS16A8L3RleHQ+Cjwvc3ZnPg==" alt="גרנט נלסון" width="88" height="88">
+      <div class="player-body">
+        <h3>גרנט נלסון<span class="en-name"><bdi dir="ltr">(Grant Nelson)</bdi></span></h3>
+        <p>נתן מה שיש לו כשהעבירות של שארפ שלחו אותו פנימה, ויצא עם נקע בקרסול. נכנס בשלישי במקום שארפ וחילק בו שלושה אסיסטים, ובשלישי גם חסם לייאפ של פירס (דוח הסופר הרשמי). ברבע הראשון קיבל טכנית על שלוש שניות בהגנה. לפי <bdi dir="ltr">NetsDaily</bdi>, הקבוצה הגדירה את הפציעה כנקע בקרסול ימין, ופרננדז אמר שזו כנראה אותה קרסול "שהוא נקע קודם", וש"הוא יחזור בקרוב", בלי לוח זמנים. ב־<bdi dir="ltr">ESPN</bdi> הוא מוגדר יום־יומי.</p>
+      </div>
+    </article>
+    <article class="player">
+      <img class="shot" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Iteg15XXnNefINeY16jXkNeV16jXlCI+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTgiIGZpbGw9IiMxYTFhMWEiLz4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NiIgZmlsbD0iIzAwMDAwMCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSI2MCIgeT0iNzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSwgQXJpYWwgSGVicmV3LCBOb3RvIFNhbnMgSGVicmV3LCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2ZmZmZmZiI+16DXmDwvdGV4dD4KPC9zdmc+" alt="נולן טראורה" width="88" height="88">
+      <div class="player-body">
+        <h3>נולן טראורה<span class="en-name"><bdi dir="ltr">(Nolan Traore)</bdi></span></h3>
+        <p>לא שיחק: ברשימת הלא־פעילים עם מתיחה בשריר הירך האחורי הימני (דוח הסופר הרשמי). אין עדכון רשמי חדש מאז ההודעה ב־<bdi dir="ltr">23.11</bdi> (בדיקה מחודשת בעוד שמונה עד עשרה שבועות); העדכון האחרון ממנו הוא מ־<bdi dir="ltr">4.12</bdi>. בלעדיו בראון ממשיך להוביל את הקו האחורי, והפעם עם <bdi dir="ltr">33:43</bdi> דקות ושיא קריירה.</p>
+      </div>
+    </article>
+    <article class="player">
+      <img class="shot" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itee15XXqNeZ16Ug15XXkteg16giPgogIDxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjU4IiBmaWxsPSIjMWExYTFhIi8+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTYiIGZpbGw9IiMwMDAwMDAiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHRleHQgeD0iNjAiIHk9IjcyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iU2Vnb2UgVUksIEFyaWFsIEhlYnJldywgTm90byBTYW5zIEhlYnJldywgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNmZmZmZmYiPtee15U8L3RleHQ+Cjwvc3ZnPg==" alt="מוריץ וגנר" width="88" height="88">
+      <div class="player-body">
+        <h3>מוריץ וגנר<span class="en-name"><bdi dir="ltr">(Moritz Wagner)</bdi></span></h3>
+        <p>לא שיחק, משחק שישי ברציפות (ניהול פציעה בברך שמאל, דוח הסופר הרשמי).</p>
+        <p>בן שרף, ג׳ושוע ג׳פרסון ודרייק פאוול לא היו בסגל (מושאלים לליגת הפיתוח), וגם צ׳ייני ג׳ונסון (חוזה דו־כיווני, בליגת הפיתוח). טרנס מאן לא שותף (החלטת מאמן); טיילר בילודו שיחק <bdi dir="ltr">46</bdi> שניות וג׳וש מינוט <bdi dir="ltr">20</bdi> שניות.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="card" id="israelis">
+    <h2>פינת הישראלים</h2>
+    <div class="israeli">
+      <div class="israeli-head">
+        <img class="shot" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IteT16DXmSDXldeV15zXoyI+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTgiIGZpbGw9IiMxYTFhMWEiLz4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NiIgZmlsbD0iIzAwMDAwMCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8dGV4dCB4PSI2MCIgeT0iNzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSwgQXJpYWwgSGVicmV3LCBOb3RvIFNhbnMgSGVicmV3LCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzNiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2ZmZmZmZiI+15PXlTwvdGV4dD4KPC9zdmc+" alt="דני וולף" width="88" height="88">
+        <h3 class="subh">דני וולף</h3>
+      </div>
+      <table class="data">
+        <thead><tr><th>נתון</th><th>ערך</th></tr></thead>
+        <tbody>
+        <tr><th>תפקיד</th><td>בחמישייה (משחק תשיעי ברציפות)</td></tr>
+        <tr><th>דקות</th><td><bdi dir="ltr">33:16</bdi></td></tr>
+        <tr><th>נקודות</th><td><bdi dir="ltr">21</bdi> (<bdi dir="ltr">6/11</bdi>, <bdi dir="ltr">6/10</bdi> לשלוש)</td></tr>
+        <tr><th>ריבאונדים</th><td><bdi dir="ltr">12</bdi> (<bdi dir="ltr">4</bdi> בהתקפה)</td></tr>
+        <tr><th>אסיסטים</th><td><bdi dir="ltr">5</bdi></td></tr>
+        <tr><th>חטיפות</th><td><bdi dir="ltr">1</bdi></td></tr>
+        <tr><th>חסימות</th><td><bdi dir="ltr">1</bdi></td></tr>
+        <tr><th>איבודים</th><td><bdi dir="ltr">1</bdi></td></tr>
+        <tr><th>עבירות</th><td><bdi dir="ltr">5</bdi></td></tr>
+        <tr><th>פלוס־מינוס</th><td><bdi dir="ltr">+15</bdi></td></tr>
+        </tbody>
+      </table>
+      <p>עוד ערב גדול, והפעם הוא היה שם ברגע שבו המשחק הוכרע. בהארכה, בפיגור <bdi dir="ltr">113–111</bdi>, השלשה שלו מסטפ־בק העלתה אותנו ל־<bdi dir="ltr">114–113</bdi>, ומאז לא ירדנו מהיתרון; בהמשך קלע שתיים משלוש זריקות העונשין ל־<bdi dir="ltr">120–113</bdi> (דוח הסופר הרשמי; <bdi dir="ltr">AP</bdi>). <bdi dir="ltr">12</bdi> ריבאונדים הם שיא קריירה, ושש שלשות משוות את שיא הקריירה שלו, בפעם השנייה ברצף. לפי <bdi dir="ltr">NetsDaily</bdi>, הוא מצטרף לווינס קרטר ולג׳יימס הארדן כשחקנים היחידים בתולדות המועדון עם <bdi dir="ltr">12</bdi> ריבאונדים, <bdi dir="ltr">5</bdi> אסיסטים ושש שלשות במשחק, והוא הרוקי או השחקן בשנה השנייה הראשון במועדון עם שלושה דאבל־דאבלים ברצף מאז ג׳ארט אלן ב־<bdi dir="ltr">2019</bdi>. מהקשת הוא עכשיו <bdi dir="ltr">42</bdi> מ־<bdi dir="ltr">81</bdi> העונה, <bdi dir="ltr">51.9%</bdi>, ולפי <bdi dir="ltr">NetsDaily</bdi> מוביל את הליגה. על זה אמר: "לא ממש, לא... אני יודע מה קורה מאחורי הקלעים" (<bdi dir="ltr">NetsDaily</bdi>).</p>
+      <p>בהגנה יש הפעם מספרים לטובה: חסימה על וויליאמסון בשלישי, וחטיפה בפתיחת הרביעי. מצד שני, חמש עבירות, והחמישית כבר בהארכה. בראון עליו: "הוא המחבר האולטימטיבי... יכול לעשות הכול, לשחק חזק בהגנה, לקחת ריבאונד, לשמור מאחד עד חמש" (<bdi dir="ltr">NetsDaily</bdi>).</p>
+    </div>
+    <div class="israeli">
+      <div class="israeli-head">
+        <img class="shot" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IteR158g16nXqNejIj4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1OCIgZmlsbD0iIzFhMWExYSIvPgogIDxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjU2IiBmaWxsPSIjMDAwMDAwIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMyIvPgogIDx0ZXh0IHg9IjYwIiB5PSI3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLCBBcmlhbCBIZWJyZXcsIE5vdG8gU2FucyBIZWJyZXcsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjM2IiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjZmZmZmZmIj7XkdepPC90ZXh0Pgo8L3N2Zz4=" alt="בן שרף" width="88" height="88">
+        <h3 class="subh">בן שרף</h3>
+      </div>
+      <table class="data">
+        <thead><tr><th>נתון</th><th>ערך</th></tr></thead>
+        <tbody>
+        <tr><th>מול ניו אורלינס</th><td>לא בסגל: ברשימת הלא־פעילים, מושאל לליגת הפיתוח</td></tr>
+        <tr><th>לונג איילנד מול ווסטצ׳סטר, <bdi dir="ltr">8.12</bdi></th><td>פתח בחמישייה: <bdi dir="ltr">16</bdi> נקודות (<bdi dir="ltr">4/11</bdi>, <bdi dir="ltr">2/5</bdi> לשלוש), <bdi dir="ltr">6</bdi> אסיסטים, <bdi dir="ltr">3</bdi> ריבאונדים, חטיפה ו־<bdi dir="ltr">2</bdi> איבודים ב־<bdi dir="ltr">25:23</bdi> דקות; הפסד <bdi dir="ltr">106–107</bdi></td></tr>
+        <tr><th>הקרסול</th><td>חזר לשחק. שרף: "אני מרגיש טוב"; מאמן לונג איילנד שון סורדס: "נקע קל" (<bdi dir="ltr">NetsDaily</bdi>)</td></tr>
+        <tr><th>הבא בלונג איילנד</th><td>שישי <bdi dir="ltr">11.12</bdi> אצל ראפטורס <bdi dir="ltr">905</bdi>, <bdi dir="ltr">19:30</bdi> שעון החוף המזרחי (שבת <bdi dir="ltr">12.12</bdi>, <bdi dir="ltr">02:30</bdi> שעון ישראל)</td></tr>
+        </tbody>
+      </table>
+      <p>חזר מהנקע בקרסול, וחזר ישר לחמישייה. מול ווסטצ׳סטר קלע <bdi dir="ltr">16</bdi> וחילק <bdi dir="ltr">6</bdi> אסיסטים, עם שני איבודים בלבד (דוח הסופר הרשמי של ה־<bdi dir="ltr">G League</bdi>). לונג איילנד הובילה <bdi dir="ltr">69–53</bdi> בהפסקה, אבל הפסידה את המחצית השנייה <bdi dir="ltr">37–54</bdi> (<bdi dir="ltr">NetsDaily</bdi>). שרף על עצמו: "לא היה משחק כל כך טוב. היינו צריכים לנצח. ויתרנו על יותר מדי ריבאונדים... נתנו להם יותר מדי מקום". בראיון ל־<bdi dir="ltr">NetsDaily</bdi> אמר גם שההגנה היא המילה המרכזית בשתי הקבוצות, ושהוא מנסה "להילחם על הדקות" בלונג איילנד כדי שזה יעבור לברוקלין. לפי <bdi dir="ltr">NetsDaily</bdi>, אין סימן מתי יחזור לברקליס.</p>
+    </div>
+  </section>
+
+  <section class="card" id="one-number">
+    <h2>מספר אחד</h2>
+    <div class="big-num">
+      <div class="eighty" style="font-size:clamp(44px,14vw,80px)"><bdi dir="ltr">55–37</bdi></div>
+      <p><bdi dir="ltr">55–37</bdi>. זה הריבאונד, ועם <bdi dir="ltr">15</bdi> ריבאונדים בהתקפה הפכנו אותו ל־<bdi dir="ltr">27</bdi> נקודות מהזדמנות שנייה, מול <bdi dir="ltr">11</bdi> שלהם (דוח הסופר הרשמי). במשחק של <bdi dir="ltr">29</bdi> חילופי הובלה, זה היתרון שהחזיק אותנו בפנים גם כשהכדור לא נכנס. והמספר שמזכיר שלא הכול היה נקי: <bdi dir="ltr">23</bdi> איבודים, ששווים <bdi dir="ltr">25</bdi> נקודות לניו אורלינס.</p>
+    </div>
+  </section>
+
+  <section class="card" id="analysis">
+    <h2>הפרשנות</h2>
+    <p><strong>שלושה ניצחונות ברצף, ו־<bdi dir="ltr">5–2</bdi> בשבעת המשחקים האחרונים. זה לא מקרי.</strong> אותה חמישייה פותחת כבר שמונה משחקים ברצף, וזה מורגש בכימיה ובפיזיות בהגנה. הריבאונד שלנו שולט: <bdi dir="ltr">147–114</bdi> בשלושת המשחקים האלה. הקליעה מבחוץ חדה: <bdi dir="ltr">38.0%</bdi> לשלוש, <bdi dir="ltr">52</bdi> מ־<bdi dir="ltr">137</bdi>. והתוצאה בלוח: ב־<bdi dir="ltr">20</bdi> המשחקים הראשונים קלענו <bdi dir="ltr">110.1</bdi> וספגנו <bdi dir="ltr">118.5</bdi>, ובשלושת האחרונים <bdi dir="ltr">119.3</bdi> מול <bdi dir="ltr">106.0</bdi>, כולל ההארכה (דוחות הסופר הרשמיים; <bdi dir="ltr">ESPN</bdi>).</p>
+    <p><strong>מה שחייבים לנקות: האיבודים.</strong> אנחנו במקום ה־<bdi dir="ltr">29</bdi> מ־<bdi dir="ltr">30</bdi> בליגה באיבודים (<bdi dir="ltr">Basketball-Reference</bdi>, לפני המשחק מול ניו אורלינס): <bdi dir="ltr">17.4</bdi> למשחק, <bdi dir="ltr">400</bdi> ב־<bdi dir="ltr">23</bdi> משחקים (<bdi dir="ltr">ESPN</bdi>; דוחות הסופר הרשמיים). ובשלושת משחקי הרצף הם רק עלו: <bdi dir="ltr">11</bdi>, <bdi dir="ltr">18</bdi>, <bdi dir="ltr">23</bdi>. ראנדל (<bdi dir="ltr">81</bdi> העונה, <bdi dir="ltr">3.52</bdi> למשחק) ובראון (<bdi dir="ltr">40</bdi>) אחראים לכשליש מכל האיבודים שלנו. אצל בראון זה בעיקר דבר אחד: <bdi dir="ltr">27</bdi> מתוך <bdi dir="ltr">40</bdi> הן מסירות רעות, ובשלושת משחקי הרצף כל שמונת האיבודים שלו היו מסירות רעות. אצל ראנדל זה משני הכיוונים: <bdi dir="ltr">35</bdi> איבודי כדור ו־<bdi dir="ltr">33</bdi> מסירות רעות. משחק יותר מחושב ופחות פזיז מצד שניהם, פחות כניסות בכוח ופחות מסירות פראיות, יוריד חתיכה גדולה מהמספר. וגם הספסל צריך להתנקות: דמין איבד <bdi dir="ltr">9</bdi> בשלושת המשחקים, בדיוק כמו ראנדל, בחצי מהדקות.</p>
+    <p><strong>אבל צריך פרופורציות.</strong> אוקלהומה הגיעה בלי וויליאמס, בלי הולמגרן ובלי וואלאס, שיקגו בלי גידי, בלי פאוול ובלי ווילסון, וניו אורלינס ב־<bdi dir="ltr">7–18</bdi>. המבחן האמיתי מחכה ביום ראשון בלילה, <bdi dir="ltr">22:00</bdi> שעון ישראל, בבית מול בוסטון, שהיא <bdi dir="ltr">16–8</bdi> ובת ארבעה ניצחונות ברצף. שם נדע אם זו קבוצה או סתם רצף נוח.</p>
+    <p><strong>ועל כל זה נוחת הטרייד.</strong> טריי מרפי השלישי וג׳ורדן פול אלינו, פורטר ומאן לניו אורלינס. מה מרפי מביא, מה פורטר נתן לנו ומה עושים עם פול, בגיליון מיוחד נפרד.</p>
+  </section>
+
+  <section class="card" id="next">
+    <h2>מה הלאה</h2>
+    <p>יריבה: בוסטון סלטיקס, בבית. </p>
+    <p>מתי: ראשון, <bdi dir="ltr">13</bdi> בדצמבר, <bdi dir="ltr">22:00</bdi> שעון ישראל (<bdi dir="ltr">15:00</bdi> שעון החוף המזרחי; לוח המשחקים של <bdi dir="ltr">ESPN</bdi>; <bdi dir="ltr">NetsDaily</bdi>). </p>
+    <p>בוסטון ב־<bdi dir="ltr">16–8</bdi>, ארבעה ניצחונות ברצף, שנייה במזרח (<bdi dir="ltr">ESPN</bdi>, טבלת הליגה). במפגש הקודם, ב־<bdi dir="ltr">27.10</bdi> בבוסטון, הפסדנו <bdi dir="ltr">124–125</bdi> בהארכה, וב־<bdi dir="ltr">NetsDaily</bdi> מזכירים את זה כאחד ההפסדים הכואבים של העונה. בוסטון משחקת הלילה בגמר גביע ה־<bdi dir="ltr">NBA</bdi> מול סן אנטוניו (<bdi dir="ltr">NetsDaily</bdi>). </p>
+    <p>על מה לשים עין: האם הטרייד של פורטר יושלם רשמית ומי יפתח במקומו. האם בראון ממשיך גם אחרי שיא הקריירה. הסנטר מאחורי שארפ, אחרי הפציעה של נלסון. והאם שלושה ברצף הופכים לארבעה, מה שלא קרה מאז ימי דוראנט וקיירי (<bdi dir="ltr">NetsDaily</bdi>).</p>
+  </section>
+
+  <section class="card" id="sources">
+    <h2>מקורות</h2>
+    <ol class="sources">
+<li><span class="n"><bdi dir="ltr">1.</bdi></span><div class="src-body"><a class="src-title" href="https://statsdmz.nba.com/pdfs/20261210/20261210_NOPBKN.pdf">דוח הסופר הרשמי, בוקס סופי (כולל לא־פעילים, נקודות בצבע וממתפרצות)</a><div class="src-meta"><bdi dir="ltr">NBA</bdi></div></div></li><li><span class="n"><bdi dir="ltr">2.</bdi></span><div class="src-body"><a class="src-title" href="https://statsdmz.nba.com/pdfs/20261210/20261210_NOPBKN_book.pdf">דוח הסופר הרשמי המלא (רבעים, מחציות, הארכה, פליי־ביי־פליי)</a><div class="src-meta"><bdi dir="ltr">NBA</bdi></div></div></li><li><span class="n"><bdi dir="ltr">3.</bdi></span><div class="src-body"><a class="src-title en" href="https://www.nba.com/nets/game/0022601219-pelicans-vs-nets-brooklyn-ny-12-10-2026">New Orleans Pelicans vs Brooklyn Nets Dec 10, 2026 Box Score</a><div class="src-meta"><bdi dir="ltr">NBA.com</bdi></div></div></li><li><span class="n"><bdi dir="ltr">4.</bdi></span><div class="src-body"><a class="src-title en" href="https://apnews.com/article/pelicans-nets-score-6a91553890cab5ee8d3826f63090c125">Randle scores 32, rookie Brown has career-high 29 as Nets beat Pelicans 121-116 in overtime</a><div class="src-meta"><bdi dir="ltr">AP</bdi>, <bdi dir="ltr">10</bdi> בדצמבר <bdi dir="ltr">2026</bdi></div></div></li><li><span class="n"><bdi dir="ltr">5.</bdi></span><div class="src-body"><a class="src-title en" href="https://nypost.com/2026/12/10/sports/nets-on-season-long-win-streak-after-sneaking-past-pelicans-in-overtime/">Nets on season-long win streak after sneaking past Pelicans in overtime</a><div class="src-meta"><bdi dir="ltr">New York Post</bdi>, בריאן לואיס, <bdi dir="ltr">10</bdi> בדצמבר <bdi dir="ltr">2026</bdi></div></div></li><li><span class="n"><bdi dir="ltr">6.</bdi></span><div class="src-body"><a class="src-title en" href="https://www.netsdaily.com/nets-scores-results/117208/nets-vs-pelicans-121-116-julius-randle-mikel-brown-jr">Nets outlast the Pelicans, win in overtime 121-116 for third straight</a><div class="src-meta"><bdi dir="ltr">NetsDaily</bdi>, קולין הלוויג, <bdi dir="ltr">11</bdi> בדצמבר <bdi dir="ltr">2026</bdi></div></div></li><li><span class="n"><bdi dir="ltr">7.</bdi></span><div class="src-body"><a class="src-title en" href="https://netswire.usatoday.com/story/sports/nba/nets/2026/12/10/nets-player-grades-after-121-116-ot-win-over-zion-williamson-pelicans/93184008007/">Nets player grades after 121-116 OT win over Zion Williamson, Pelicans</a><div class="src-meta"><bdi dir="ltr">Nets Wire</bdi>, שריף פיליפס־קיטון, <bdi dir="ltr">10</bdi> בדצמבר <bdi dir="ltr">2026</bdi></div></div></li><li><span class="n"><bdi dir="ltr">8.</bdi></span><div class="src-body"><a class="src-title en" href="https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks">Sources: Nets acquiring Trey Murphy, Jordan Poole from Pelicans for Michael Porter, Terance Mann, two 1st-rounders</a><div class="src-meta"><bdi dir="ltr">ESPN</bdi>, שמס חרניה, <bdi dir="ltr">10</bdi> בדצמבר <bdi dir="ltr">2026</bdi></div></div></li><li><span class="n"><bdi dir="ltr">9.</bdi></span><div class="src-body"><a class="src-title en" href="https://www.nba.com/news/nets-pelicans-michael-porter-jr-trey-murphy-trade">Reports: Nets deal Michael Porter Jr. to Pelicans in 4-player swap</a><div class="src-meta"><bdi dir="ltr">NBA.com</bdi></div></div></li><li><span class="n"><bdi dir="ltr">10.</bdi></span><div class="src-body"><a class="src-title en" href="https://nypost.com/2026/12/11/sports/nets-acquire-trey-murphy-iii-jordan-poole-in-blockbuster-trade-with-pelicans/">Nets acquire Trey Murphy III, Jordan Poole in blockbuster trade with Pelicans</a><div class="src-meta"><bdi dir="ltr">New York Post</bdi>, בריאן לואיס, <bdi dir="ltr">11</bdi> בדצמבר <bdi dir="ltr">2026</bdi></div></div></li><li><span class="n"><bdi dir="ltr">11.</bdi></span><div class="src-body"><a class="src-title" href="https://statsdmz.nba.com/pdfs/20261202/20261202_BKNOKC.pdf">דוח הסופר הרשמי: אוקלהומה סיטי מול ברוקלין, 2 בדצמבר</a><div class="src-meta"><bdi dir="ltr">NBA</bdi></div></div></li><li><span class="n"><bdi dir="ltr">12.</bdi></span><div class="src-body"><a class="src-title" href="https://statsdmz.nba.com/pdfs/20261207/20261207_BKNCHI.pdf">דוח הסופר הרשמי: שיקגו מול ברוקלין, 7 בדצמבר</a><div class="src-meta"><bdi dir="ltr">NBA</bdi></div></div></li><li><span class="n"><bdi dir="ltr">13.</bdi></span><div class="src-body"><a class="src-title" href="https://www.basketball-reference.com/leagues/NBA_2027.html">2026-27 NBA Season Summary</a><div class="src-meta"><bdi dir="ltr">Basketball-Reference</bdi></div></div></li><li><span class="n"><bdi dir="ltr">14.</bdi></span><div class="src-body"><a class="src-title" href="https://www.basketball-reference.com/teams/BRK/2027.html">2026-27 Brooklyn Nets Roster and Stats</a><div class="src-meta"><bdi dir="ltr">Basketball-Reference</bdi></div></div></li><li><span class="n"><bdi dir="ltr">15.</bdi></span><div class="src-body"><a class="src-title" href="https://statsdmz.nba.com/pdfs/20261208/20261208_WESLIN.pdf">דוח הסופר הרשמי: לונג איילנד מול ווסטצ׳סטר, 8 בדצמבר</a><div class="src-meta"><bdi dir="ltr">G League</bdi></div></div></li><li><span class="n"><bdi dir="ltr">16.</bdi></span><div class="src-body"><a class="src-title en" href="https://www.netsdaily.com/longislandnets/117141/playing-well-in-g-league-ben-saraf-hopes-to-bring-it-to-brooklyn">Playing well in G League, Ben Saraf hopes to bring it to Brooklyn</a><div class="src-meta"><bdi dir="ltr">NetsDaily</bdi>, סקוט מיטשל, <bdi dir="ltr">9</bdi> בדצמבר <bdi dir="ltr">2026</bdi></div></div></li><li><span class="n"><bdi dir="ltr">17.</bdi></span><div class="src-body"><a class="src-title" href="https://www.espn.com/nba/team/schedule/_/name/bkn">לוח המשחקים של ברוקלין</a><div class="src-meta"><bdi dir="ltr">ESPN</bdi></div></div></li><li><span class="n"><bdi dir="ltr">18.</bdi></span><div class="src-body"><a class="src-title" href="https://www.espn.com/nba/standings">טבלת הליגה</a><div class="src-meta"><bdi dir="ltr">ESPN</bdi></div></div></li>
+    </ol>
+  </section>
+
+  <p class="foot">גיליון 13 · ניוזלטר נטס · 11 בדצמבר 2026<br>
+<span style="display:block;margin-top:6px;font-size:11px;">הסמל והאווטארים הם עיצוב מקורי של הניוזלטר, לא סימנים או תמונות רשמיים של ה־NBA. הנתונים מהבוקס סקור הרשמי, עם קישור למקורות.</span></p>
+</div>
+</body>
+</html>
